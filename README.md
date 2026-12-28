@@ -28,6 +28,25 @@ A shop whose catalog, stock and orders are served as MCP tools to an AI chat. Or
 
 More on [Medium](https://medium.com/@o.ifeoluwah).
 
+### 🎤 Speaking
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=rT3_qBXA9rc"><img src="https://i.ytimg.com/vi/rT3_qBXA9rc/hqdefault.jpg" alt="Software Design Patterns workshop video" width="100%" /></a>
+<br /><b>Software Design Patterns</b><br />
+Engineering workshop · How to structure code so it stays easy to change.<br />
+<a href="https://www.youtube.com/watch?v=rT3_qBXA9rc">▶ Watch on YouTube</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=JmpR_rSz0fs"><img src="https://i.ytimg.com/vi/JmpR_rSz0fs/hqdefault.jpg" alt="Learn Node.js Backend workshop video" width="100%" /></a>
+<br /><b>Learn Node.js Backend</b><br />
+Women Techmakers Ethiopia · A beginner-friendly introduction to building backends.<br />
+<a href="https://www.youtube.com/watch?v=JmpR_rSz0fs">▶ Watch on YouTube</a>
+</td>
+</tr>
+</table>
+
 ### 🧰 Stack
 
 <p>
