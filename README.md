@@ -83,5 +83,5 @@ Women Techmakers Ethiopia · A beginner-friendly introduction to building backen
 I'm open to remote backend, full stack and AI engineering roles, and I can overlap with US Eastern hours.
 
 <p>
-<a href="mailto:o.ifeoluwah@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge" alt="Email" /></a> <a href="https://linkedin.com/in/ifeoluwa-oluwafemi/"><img src="https://img.shields.io/badge/LinkedIn-ffd23f?style=for-the-badge" alt="LinkedIn" /></a> <a href="https://medium.com/@o.ifeoluwah"><img src="https://img.shields.io/badge/Medium-c9dcff?style=for-the-badge" alt="Medium" /></a> <a href="https://github.com/Ifeoluwa5983/portfolio-next"><img src="https://img.shields.io/badge/Portfolio_code-c4ecd2?style=for-the-badge" alt="Portfolio code" /></a>
+<a href="mailto:o.ifeoluwah@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge" alt="Email" /></a> <a href="https://linkedin.com/in/ifeoluwa-oluwafemi/"><img src="https://img.shields.io/badge/LinkedIn-ffd23f?style=for-the-badge" alt="LinkedIn" /></a> <a href="https://medium.com/@o.ifeoluwah"><img src="https://img.shields.io/badge/Medium-c9dcff?style=for-the-badge" alt="Medium" /></a> <a href="https://ifeoluwadorcas.com"><img src="https://img.shields.io/badge/Portfolio-c4ecd2?style=for-the-badge" alt="Portfolio" /></a>
 </p>
