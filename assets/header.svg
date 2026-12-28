@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#d6d3cc"/></pattern>
+  </defs>
+  <rect x="3" y="3" width="1194" height="414" rx="22" fill="#fff" stroke="#111" stroke-width="5"/>
+  <rect x="6" y="6" width="1188" height="408" rx="20" fill="url(#dots)"/>
+
+  <g transform="rotate(-3 150 150)">
+    <rect x="62" y="96" width="232" height="132" rx="12" fill="#111"/>
+    <rect x="56" y="90" width="232" height="132" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+    <path d="M56 102a12 12 0 0 1 12-12h208a12 12 0 0 1 12 12v18H56z" fill="#f3f2ee" stroke="#111" stroke-width="3"/>
+    <circle cx="74" cy="105" r="5" fill="#ffd23f" stroke="#111" stroke-width="2"/><circle cx="90" cy="105" r="5" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="106" cy="105" r="5" fill="#fff" stroke="#111" stroke-width="2"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="14">
+      <text x="72" y="146" fill="#c2185b" font-weight="700">BEGIN;</text>
+      <text x="72" y="166"><tspan fill="#c2185b" font-weight="700">SELECT</tspan> stock</text>
+      <text x="72" y="186"><tspan fill="#c2185b" font-weight="700">FOR UPDATE</tspan>;</text>
+      <text x="72" y="206"><tspan fill="#c2185b" font-weight="700">COMMIT</tspan>; <tspan fill="#777">-- 1 sold</tspan></text>
+    </g>
+  </g>
+  <g transform="rotate(-2 130 300)">
+    <rect x="76" y="276" width="170" height="44" rx="10" fill="#111"/>
+    <rect x="70" y="270" width="170" height="44" rx="10" fill="#c4ecd2" stroke="#111" stroke-width="3"/>
+    <text x="155" y="298" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="700">HTTP 200 OK</text>
+  </g>
+
+  <rect x="350" y="70" width="500" height="280" fill="none" stroke="#2f6bff" stroke-width="2"/>
+  <g fill="#fff" stroke="#2f6bff" stroke-width="2"><rect x="345" y="65" width="10" height="10"/><rect x="845" y="65" width="10" height="10"/><rect x="345" y="345" width="10" height="10"/><rect x="845" y="345" width="10" height="10"/></g>
+  <text x="352" y="58" fill="#2f6bff" font-family="Menlo, Consolas, monospace" font-size="13">Frame · About me</text>
+  <text x="384" y="150" font-size="58" font-weight="800" letter-spacing="-2" fill="#111">Ifeoluwa Dorcas</text>
+  <text x="384" y="212" font-size="58" font-weight="800" letter-spacing="-2" fill="#111">Oluwafemi</text>
+  <text x="386" y="252" font-size="20" fill="#444">Backend and AI engineer · 7 years</text>
+  <rect x="390" y="276" width="420" height="50" rx="12" fill="#111"/>
+  <rect x="384" y="270" width="420" height="50" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="402" y="301" font-size="17" fill="#111">Build a payments flow that never double charges</text>
+  <rect x="542" y="364" width="116" height="22" rx="5" fill="#2f6bff"/>
+  <text x="600" y="379" text-anchor="middle" fill="#fff" font-family="Menlo, Consolas, monospace" font-size="12">Remote · UTC+1</text>
+
+  <g transform="rotate(3 1010 140)">
+    <rect x="916" y="96" width="210" height="84" rx="12" fill="#111"/>
+    <rect x="910" y="90" width="210" height="84" rx="12" fill="#111" stroke="#111" stroke-width="3"/>
+    <text x="930" y="134" fill="#fff" font-size="34" font-weight="800">380,000</text>
+    <text x="930" y="158" fill="#ddd" font-family="Menlo, Consolas, monospace" font-size="13">merchants served</text>
+  </g>
+  <g transform="rotate(2 1010 250)">
+    <rect x="926" y="216" width="180" height="70" rx="12" fill="#111"/>
+    <rect x="920" y="210" width="180" height="70" rx="12" fill="#c9dcff" stroke="#111" stroke-width="3"/>
+    <text x="938" y="238" fill="#555" font-family="Menlo, Consolas, monospace" font-size="12">tests</text>
+    <text x="938" y="264" font-size="20" font-weight="700">27 passing</text>
+  </g>
+  <g transform="translate(1000 300)">
+    <path d="M0 14v44c0 7 14 12 32 12s32-5 32-12V14" fill="#ffd8c2" stroke="#111" stroke-width="3"/>
+    <ellipse cx="32" cy="14" rx="32" ry="12" fill="#fff" stroke="#111" stroke-width="3"/>
+    <path d="M0 36c0 7 14 12 32 12s32-5 32-12" fill="none" stroke="#111" stroke-width="3"/>
+  </g>
+
+  <g transform="translate(812 44)">
+    <path d="M0 0l7 19 2.6-7.4L17 9z" fill="#ffd23f" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="16" y="16" width="78" height="22" rx="6" fill="#ffd23f" stroke="#111" stroke-width="2"/>
+    <text x="55" y="31" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700">Ifeoluwa</text>
+  </g>
+  <g transform="translate(866 332)">
+    <path d="M0 0l7 19 2.6-7.4L17 9z" fill="#ddd3fb" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="16" y="16" width="84" height="22" rx="6" fill="#ddd3fb" stroke="#111" stroke-width="2"/>
+    <text x="58" y="31" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700">Your team</text>
+  </g>
+</svg>
