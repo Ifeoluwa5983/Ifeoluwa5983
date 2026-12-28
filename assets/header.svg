@@ -38,8 +38,8 @@
   <g transform="rotate(3 1010 140)">
     <rect x="916" y="96" width="210" height="84" rx="12" fill="#111"/>
     <rect x="910" y="90" width="210" height="84" rx="12" fill="#111" stroke="#111" stroke-width="3"/>
-    <text x="930" y="134" fill="#fff" font-size="34" font-weight="800">380,000</text>
-    <text x="930" y="158" fill="#ddd" font-family="Menlo, Consolas, monospace" font-size="13">merchants served</text>
+    <text x="930" y="134" fill="#fff" font-size="34" font-weight="800">20% → 5%</text>
+    <text x="930" y="158" fill="#ddd" font-family="Menlo, Consolas, monospace" font-size="13">API timeouts</text>
   </g>
   <g transform="rotate(2 1010 250)">
     <rect x="926" y="216" width="180" height="70" rx="12" fill="#111"/>

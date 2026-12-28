@@ -4,9 +4,9 @@
 
 I'm a backend and AI engineer with 7 years of experience. I build the parts of a product that have to be right: payments that never double charge, inventory that never oversells, permissions that never leak, and LLM features that treat a model's output like any other untrusted input.
 
-| 7 yrs | 380,000 | 100,000+ | 40%+ |
+| 7 yrs | 5 | 20% → 5% | 40%+ |
 | :-- | :-- | :-- | :-- |
-| building backends, since 2019 | merchants on the platform I work on | requests a day through the backend I work on | faster API responses after my optimisation work |
+| building backends, since 2019 | companies worked with | API timeouts and memory errors, cut from 20% to 5% | faster API responses after my optimisation work |
 
 ### 🛠️ What I build
 
